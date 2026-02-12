@@ -4,15 +4,33 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style type="text/tailwindcss">
-      @theme {
-        --color-clifford: #da373d;
-      }
-    </style>
+    <title>Mukesh Kumar</title>
   </head>
-  <body>
-    <h1 class="text-3xl font-bold underline text-clifford">
-    
+  <body class="bg-gray-100">
+
+    <!-- Heading -->
+    <h1 class="text-3xl font-bold underline text-center mt-6">
+      Mukesh Kumar!
     </h1>
+
+    <!-- Navbar -->
+    <nav class="border p-4 bg-orange-800 text-white font-bold text-xl mt-4">
+      <ul class="flex justify-center gap-8">
+        <li><a href="/" class="hover:text-gray-300">Home</a></li>
+        <li><a href="/" class="hover:text-gray-300">About</a></li>
+        <li><a href="/" class="hover:text-gray-300">Contact</a></li>
+        <li><a href="/" class="hover:text-gray-300">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex flex-col lg:flex-row gap-4 p-4">
+      <section class="border w-full md:w-[300px] h-80 bg-white shadow">
+        <h2 class="text-2xl font-bold text-center mt-4">
+          Responsive Section
+        </h2>
+      </section>
+    </main>
+
   </body>
 </html>
